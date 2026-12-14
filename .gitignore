@@ -1,0 +1,8 @@
+secrets.h
+*adminsdk*.json
+.env
+__pycache__/
+*.xlsx
+*.csv
+.venv/
+.vscode/
