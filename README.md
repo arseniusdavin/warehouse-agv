@@ -46,6 +46,10 @@ The firmware reads the database without signing in, so the database must be in t
 | Left motor: enable, in 1, in 2 | 12, 25, 26 |
 | Right motor: enable, in 1, in 2 | 14, 32, 33 |
 
+## Status
+
+I cleaned up the firmware for this repo. This version compiles, but it has not been tested on the real hardware since then.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
