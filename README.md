@@ -1,6 +1,6 @@
 # Warehouse AGV
 
-Path planning and control for a small automated guided vehicle (AGV) that stores and picks items in a warehouse. Made for my Master's thesis at Universitas Diponegoro (UNDIP).
+Path planning and control for a small automated guided vehicle (AGV) that stores and picks items in a warehouse. Made for my Master's thesis project, **Smart Warehouse**, at Universitas Diponegoro (UNDIP).
 
 The warehouse is a graph of 12 nodes, A to L. The car starts at L, drives to a node to store or pick an item, and replans when a route is blocked.
 
